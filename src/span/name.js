@@ -156,11 +156,8 @@ export default withStyle(NameSpan)`
 
   border: none;
   display: inline-block;
-  font-size: inherit;
   text-align: left;
   background: transparent;
-  font-weight: inherit;
-  font-family: inherit;
 
   [contentEditable] {
     border: 1px solid black;
