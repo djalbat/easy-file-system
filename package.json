@@ -1,7 +1,7 @@
 {
   "name": "easy-file-system",
   "author": "James Smith",
-  "version": "5.0.159",
+  "version": "5.0.160",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/easy-file-system",
   "description": "A file system explorer and a rubbish bin.",
@@ -11,16 +11,16 @@
   },
   "dependencies": {
     "easy": "^25.1.2",
-    "easy-drag-and-drop": "^1.3.411",
-    "necessary": "^17.7.19"
+    "easy-drag-and-drop": "^1.3.412",
+    "necessary": "^17.7.22"
   },
   "devDependencies": {
     "@swc/core": "1.13.20",
     "easy-with-style": "^3.0.630",
     "esbuild": "0.11.14",
     "lively-cli": "^3.0.3",
-    "subservience": "^1.2.23",
-    "sufficient": "^2.0.113",
+    "subservience": "^1.2.24",
+    "sufficient": "^2.0.114",
     "watchful-cli": "^1.7.102"
   },
   "scripts": {
